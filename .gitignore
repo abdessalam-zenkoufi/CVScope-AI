@@ -1,0 +1,34 @@
+# تجاهل كل الملفات والمجلدات افتراضياً
+*
+
+# استثناء الملفات الأساسية للمستودع
+!.gitignore
+!README.md
+
+# ملفات الكود (Python)
+!1_download_data.py
+!2_explore_data.py
+!3_inspect_categories.py
+!4_preprocess_and_split.py
+!5_feature_engineering.py
+!6_train_classifiers.py
+!7_clustering_regression_ranking.py
+!8_improved_ranking.py
+!app_gui.py
+!audit_v10.py
+!utils.py
+
+# ملفات التشغيل والتثبيت (Windows Batch)
+!setup.bat
+!install_ui.bat
+!run1-6.bat
+!run7-8_audit.bat
+!run_app.bat
+
+# مجلد results (السماح بالصور والـ CSV فقط لتعمل داخل README.md)
+!results/
+results/*
+!results/confusion_matrix.png
+!results/v10_clustering_elbow_silhouette.png
+!results/v10_clustering_umap2d.png
+!results/*.csv

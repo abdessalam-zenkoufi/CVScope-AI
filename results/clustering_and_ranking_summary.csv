@@ -1,0 +1,5 @@
+Task,Metric_1,Metric_2,Metric_3
+Clustering - KMeans SVD (k=11),Silhouette=0.1004,Davies-Bouldin=2.7534,ARI=0.3103 | NMI=0.5106
+Clustering - KMeans UMAP15 (k=11),Silhouette=0.5984,Davies-Bouldin=0.5780,ARI=0.4259 | NMI=0.5282
+Clustering - CAH UMAP15 (k=11),Silhouette=0.5834,Davies-Bouldin=0.6632,ARI=0.4268 | NMI=0.5332
+Ranking - Baseline Top-5,Precision@5=0.8727,Recall@5=0.1874,MRR@5=0.9545 | NDCG@5=0.8804
